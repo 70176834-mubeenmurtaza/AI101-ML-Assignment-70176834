@@ -5,3 +5,9 @@ matplotlib
 seaborn
 scipy
 jupyter
+datasets
+transformers
+sentencepiece
+sacrebleu
+evaluate
+torch
