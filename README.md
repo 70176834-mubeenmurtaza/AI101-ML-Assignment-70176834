@@ -1,120 +1,169 @@
-# AI-101 Machine Learning Assignment
+# 🧠 AI-101 | Machine Learning & NLP Portfolio
 
-## A1 – Breast Cancer Diagnosis Using Machine Learning
+### End-to-End Machine Learning, Fraud Detection & Neural Machine Translation
 
-This project uses machine learning algorithms to classify breast cancer tumors as benign or malignant using the Breast Cancer Wisconsin Diagnostic dataset.
+**Student:** Mubeen Murtaza  
+**Roll Number:** 70176834  
+**Section:** C  
+**Program:** BS Embedded Systems  
+**University:** University of Lahore
 
-### Dataset
-- Samples: 569
-- Features: 30
-- Classes: Benign and Malignant
+---
 
-### Machine Learning Models
-1. Logistic Regression
-2. Support Vector Machine (RBF)
-3. Random Forest
+## 🚀 Project Overview
 
-### Techniques
-- Exploratory Data Analysis (EDA)
-- Stratified Train-Test Split
-- Feature Scaling
-- 5-Fold Stratified Cross-Validation
-- Grid Search Hyperparameter Tuning
-- Model Evaluation
-- Threshold Analysis
-- Feature Importance
-- Correlation-Based Feature Selection
+This repository contains three machine learning projects completed as part of the AI-101 Machine Learning Assignment.
 
-### Best Test Result
-Logistic Regression achieved:
-- Accuracy: 97.37%
-- Precision: 97.56%
-- Recall: 95.24%
-- F1-Score: 96.39%
-- ROC-AUC: 99.54%
+The projects cover tabular classification, imbalanced fake job posting detection, and English-to-Urdu neural machine translation.
 
-### Tools and Libraries
+## 🛠️ Technologies Used
+
 - Python
 - Google Colab
-- NumPy
-- Pandas
-- Matplotlib
-- Seaborn
+- NumPy & Pandas
 - Scikit-learn
-
-### Project File
-`A1_Breast_Cancer_Diagnosis.ipynb`
----
-
-## B1 – Fake Job Postings Detection
-
-This project uses machine learning to classify job postings as real or fake using the EMSCAD dataset.
-
-### Machine Learning Models
-1. Logistic Regression
-2. Linear Support Vector Machine
-3. Complement Naive Bayes
-
-### Techniques
-- Text Preprocessing
-- TF-IDF Feature Extraction
-- Structured Feature Engineering
-- Stratified Train-Test Split
-- Cross-Validation
-- Model Evaluation
-- Feature Ablation Analysis
-
-### Best Test Result
-Combined Text and Structured SVM:
-- Accuracy: 99.03%
-- Precision: 95.61%
-- Recall: 83.85%
-- F1-Score: 89.34%
-
-### Project Files
-`B1_Fake_Job_Postings/`
+- PyTorch
+- Hugging Face Transformers
+- Matplotlib & Seaborn
+- SacreBLEU & chrF
 
 ---
 
-## C1 – English-to-Urdu Neural Machine Translation
+## 📋 Student & Course Information
 
-This project translates English sentences into Urdu using neural machine translation.
+| Attribute | Details |
+|---|---|
+| Student Name | Mubeen Murtaza |
+| Roll Number | 70176834 |
+| Section | C |
+| Program | BS Embedded Systems |
+| University | University of Lahore |
+| Course | AI-101 — Machine Learning |
+| Selected Tasks | A1, B1, C1 |
 
-### Models
-1. GRU Encoder-Decoder with Bahdanau Attention
-2. Pretrained Helsinki-NLP MarianMT
+---
 
-### Techniques
-- OPUS-100 Dataset
-- Text Cleaning and Preprocessing
-- Word-Level Tokenization
-- Teacher Forcing
-- Greedy and Beam Search Decoding
-- BLEU and chrF Evaluation
-- Attention Visualization
+## 📂 Project Deliverables
 
-### Results
+| Task | Project | Dataset | Notebook / Report |
+|---|---|---|---|
+| A1 | Breast Cancer Diagnosis | Breast Cancer Wisconsin | [Notebook & Files](A1_Breast_Cancer/) |
+| B1 | Fake Job Postings Detection | EMSCAD | [Notebook & Files](B1_Fake_Job_Postings/) |
+| C1 | English-to-Urdu Translation | OPUS-100 (en-ur) | [Notebook & Files](C1_English_Urdu_Translation/) |
+
+---
+
+## 🏆 Experimental Highlights
+
+### A1 — Breast Cancer Diagnosis
+
+**Problem:** Classifying breast tumors as benign or malignant.
+
+- Dataset: 569 samples and 30 features.
+- Models: Logistic Regression, RBF SVM, Random Forest.
+- Techniques: EDA, feature scaling, cross-validation, Grid Search and threshold analysis.
+
+**Best Test Results — Logistic Regression**
+
+| Metric | Score |
+|---|---:|
+| Accuracy | 97.37% |
+| Precision | 97.56% |
+| Recall | 95.24% |
+| F1-Score | 96.39% |
+| ROC-AUC | 99.54% |
+
+### B1 — Fake Job Postings Detection
+
+**Problem:** Detecting fraudulent job advertisements.
+
+- Dataset: EMSCAD — 17,880 job postings.
+- Models: Logistic Regression, Linear SVM, Complement Naive Bayes.
+- Techniques: Text preprocessing, TF-IDF, structured feature engineering and feature ablation.
+
+**Best Test Results — Combined Text and Structured SVM**
+
+| Metric | Score |
+|---|---:|
+| Accuracy | 99.03% |
+| Precision | 95.61% |
+| Recall | 83.85% |
+| F1-Score | 89.34% |
+
+### C1 — English-to-Urdu Neural Machine Translation
+
+**Problem:** Translating English sentences into Urdu.
+
+- Dataset: OPUS-100 (English-Urdu).
+- Model 1: GRU Encoder-Decoder with Bahdanau Attention.
+- Model 2: Pretrained Helsinki-NLP MarianMT.
+- Techniques: Word-level tokenization, teacher forcing, greedy decoding and beam search.
+
+**Test Results**
+
 | Model | BLEU | chrF |
 |---|---:|---:|
 | GRU (Greedy) | 2.01 | 13.54 |
 | GRU (Beam Search) | 2.36 | 13.98 |
 | MarianMT | 25.54 | 46.24 |
 
-### Project Files
-`C1_English_Urdu_Translation/`
+---
+
+## 📁 Repository Structure
+
+```text
+AI101-ML-Assignment-70176834/
+│
+├── A1_Breast_Cancer/
+│   ├── data/
+│   ├── figures/
+│   ├── report/
+│   ├── A1_Breast_Cancer_Diagnosis.ipynb
+│   └── README.md
+│
+├── B1_Fake_Job_Postings/
+│   ├── data/
+│   ├── figures/
+│   ├── report/
+│   ├── B1_Fake_Job_Postings.ipynb
+│   └── README.md
+│
+├── C1_English_Urdu_Translation/
+│   ├── data/
+│   ├── figures/
+│   ├── report/
+│   ├── AI101_C1_English_to_Urdu_Translation.ipynb
+│   └── README.md
+│
+├── AI_DISCLOSURE.md
+├── requirements.txt
+├── .gitignore
+└── README.md
+```
 
 ---
 
-## Student Information
+## ▶️ How to Run
 
-- **Name:** Mubeen Murtaza
-- **Roll Number:** 70176834
-- **Section:** C
-- **Program:** BS Embedded Systems
-- **University:** University of Lahore
+1. Open the required Jupyter Notebook.
+2. Select Google Colab or a compatible Jupyter environment.
+3. Install dependencies using `requirements.txt`.
+4. Run notebook cells in sequential order.
+5. Follow the dataset instructions documented in each task folder.
 
-## How to Run
+---
 
-1. Open the required `.ipynb` notebook in Google Colab.
-2. Install the libraries listed in `requirements.txt`.
-3. Run the notebook cells in order.
+## 📜 Academic Integrity & AI Use Disclosure
+
+All project implementations, experiments, evaluation results and reports are documented in their respective task folders.
+
+AI assistance was used for learning support, debugging, documentation and report preparation. Details are provided in [AI_DISCLOSURE.md](AI_DISCLOSURE.md).
+
+---
+
+## 🎓 Final Submission
+
+**AI-101 Machine Learning Assignment — Fall 2026**
+
+[View Final Release — v1.0-final](https://github.com/70176834-mubeenmurtaza/AI101-ML-Assignment-70176834/releases/tag/v1.0-final)
+
