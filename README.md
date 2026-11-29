@@ -1,144 +1,111 @@
-# 🧠 AI-101 | Machine Learning & NLP Portfolio
+ <div align="center">
 
-### End-to-End Machine Learning • Fraud Detection • Neural Machine Translation
+# ✦ MIDNIGHT LAB
+### INTELLIGENT SYSTEMS · MACHINE LEARNING PORTFOLIO
 
-<p align="center">
-  <img src="https://img.shields.io/badge/AI--101-Machine%20Learning-243B67?style=for-the-badge&logo=google-scholar&logoColor=white" />
-  <img src="https://img.shields.io/badge/University_of_Lahore-UOL-5B4B8A?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Submission-Final-168C83?style=for-the-badge" />
-</p>
+**Three problems. Three approaches. One portfolio.**
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3.x-3776AB?style=flat-square&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Scikit--Learn-ML-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" />
-  <img src="https://img.shields.io/badge/PyTorch-Deep%20Learning-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" />
-  <img src="https://img.shields.io/badge/Hugging%20Face-NLP-FFD21E?style=flat-square&logo=huggingface&logoColor=black" />
-  <img src="https://img.shields.io/badge/Google-Colab-F9AB00?style=flat-square&logo=googlecolab&logoColor=white" />
-</p>
+A collection of machine learning experiments exploring medical diagnosis, fraud detection, and neural machine translation.
 
----
+<br>
 
-## 👩‍💻 Student & Course Information
+![Python](https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Machine Learning](https://img.shields.io/badge/MACHINE_LEARNING-7B61FF?style=for-the-badge)
+![Deep Learning](https://img.shields.io/badge/DEEP_LEARNING-00BFD8?style=for-the-badge)
+![Status](https://img.shields.io/badge/STATUS-COMPLETED-20BFA9?style=for-the-badge)
 
-| Attribute | Details |
-|:---|:---|
-| **Student Name** | Mubeen Murtaza |
-| **Roll Number** | 70176834 |
-| **Program** | BS Embedded Systems |
-| **Department** | Department of Intelligent Systems |
-| **University** | The University of Lahore (UOL) |
-| **Section** | C |
-| **Course** | AI-101 — Machine Learning |
-| **Selected Tasks** | A1 · B1 · C1 |
+**AI-101 · FALL 2026**
+
+</div>
 
 ---
 
-## 📌 Project Overview
+## ◈ THE RESEARCH COLLECTION
 
-This repository presents three practical machine learning projects covering structured data classification, imbalanced text-based fraud detection, and neural machine translation.
+### 01 / CLASSIFY
+**Breast Cancer Diagnosis**
 
-| Task | Project | Learning Domain |
-|:---:|:---|:---|
-| **A1** | Breast Cancer Diagnosis | Supervised Learning |
-| **B1** | Fake Job Postings Detection | NLP + Structured Data |
-| **C1** | English-to-Urdu Translation | Neural Machine Translation |
+> Can machine learning distinguish malignant tumours from benign ones?
 
----
+- Dataset: Breast Cancer Wisconsin Diagnostic
+- Models: Logistic Regression, SVM, Random Forest
+- Methods: Feature scaling, cross-validation, hyperparameter tuning and feature analysis
 
-## 🏆 Experimental Results
-
-### A1 — Breast Cancer Diagnosis
-
-**Dataset:** Breast Cancer Wisconsin Diagnostic Dataset
-
-| Metric | Test Result |
-|:---|---:|
+| Evaluation | Result |
+|:--|--:|
 | Accuracy | **97.37%** |
 | Precision | **97.56%** |
 | Recall | **95.24%** |
 | F1-Score | **96.39%** |
 | ROC-AUC | **99.54%** |
 
-**Models:** Logistic Regression · SVM (RBF) · Random Forest
+[↗ Explore A1 Project](A1_Breast_Cancer/)
 
-**Key techniques:** EDA, feature scaling, stratified splitting, cross-validation, hyperparameter tuning and threshold analysis.
+---
 
-📂 [Explore A1 Project](A1_Breast_Cancer/)
+### 02 / DETECT
+**Fake Job Postings Detection**
 
-### B1 — Fake Job Postings Detection
+> Can machine learning identify fraudulent job advertisements?
 
-**Dataset:** EMSCAD — 17,880 job postings
+- Dataset: Employment Scam Aegean Dataset (EMSCAD)
+- Models: Logistic Regression, Linear SVM, Complement Naive Bayes
+- Methods: TF-IDF, structured features, class balancing and model comparison
 
-| Metric | Test Result |
-|:---|---:|
+| Evaluation | Result |
+|:--|--:|
 | Accuracy | **99.03%** |
 | Precision | **95.61%** |
 | Recall | **83.85%** |
 | F1-Score | **89.34%** |
 
-**Best Model:** Combined Text + Structured Linear SVM
-
-**Key techniques:** Text preprocessing, TF-IDF, feature engineering, class balancing, cross-validation and feature ablation.
-
-📂 [Explore B1 Project](B1_Fake_Job_Postings/)
-
-### C1 — English-to-Urdu Neural Machine Translation
-
-**Dataset:** OPUS-100 (English–Urdu)
-
-| Model | BLEU | chrF |
-|:---|---:|---:|
-| GRU — Greedy Search | 2.01 | 13.54 |
-| GRU — Beam Search | 2.36 | 13.98 |
-| MarianMT — Pretrained | **25.54** | **46.24** |
-
-**Architectures:** GRU Encoder–Decoder with Bahdanau Attention · Helsinki-NLP MarianMT
-
-**Key techniques:** Text cleaning, word-level tokenization, teacher forcing, greedy decoding, beam search and attention visualization.
-
-📂 [Explore C1 Project](C1_English_Urdu_Translation/)
+[↗ Explore B1 Project](B1_Fake_Job_Postings/)
 
 ---
 
-## 🛠️ Technologies & Tools
+### 03 / TRANSLATE
+**English-to-Urdu Neural Machine Translation**
 
-| Category | Technologies |
-|:---|:---|
-| Programming | Python |
-| Data Processing | NumPy, Pandas |
-| Classical ML | Scikit-learn |
-| Deep Learning | PyTorch |
-| NLP & Translation | Hugging Face Transformers, SentencePiece |
-| Visualization | Matplotlib, Seaborn |
-| Development | Google Colab, Jupyter Notebook |
-| Version Control | Git & GitHub |
+> How effectively can neural networks translate English sentences into Urdu?
+
+- Dataset: OPUS-100 English–Urdu
+- Architecture: GRU Encoder–Decoder with Bahdanau Attention
+- Models: Custom GRU and pretrained MarianMT
+- Methods: Tokenization, attention visualization, greedy and beam search decoding
+
+| Evaluation | Custom GRU | MarianMT |
+|:--|--:|--:|
+| BLEU | 2.01 | **25.54** |
+| chrF | 13.54 | **46.24** |
+
+[↗ Explore C1 Project](C1_English_Urdu_Translation/)
 
 ---
 
-## 📁 Repository Structure
+## ◈ REPOSITORY BLUEPRINT
 
 ```text
 AI101-ML-Assignment-70176834/
 │
 ├── A1_Breast_Cancer/
-│   ├── A1_Breast_Cancer_Diagnosis.ipynb
 │   ├── data/
 │   ├── figures/
 │   ├── report/
+│   ├── A1_Breast_Cancer_Diagnosis.ipynb
 │   └── README.md
 │
 ├── B1_Fake_Job_Postings/
-│   ├── B1_Fake_Job_Postings.ipynb
 │   ├── data/
 │   ├── figures/
 │   ├── report/
+│   ├── B1_Fake_Job_Postings.ipynb
 │   └── README.md
 │
 ├── C1_English_Urdu_Translation/
-│   ├── AI101_C1_English_to_Urdu_Translation.ipynb
 │   ├── data/
 │   ├── figures/
 │   ├── report/
+│   ├── AI101_C1_English_to_Urdu_Translation.ipynb
 │   └── README.md
 │
 ├── AI_DISCLOSURE.md
@@ -149,24 +116,67 @@ AI101-ML-Assignment-70176834/
 
 ---
 
-## 🚀 How to Run
+## ◈ TECHNOLOGY STACK
 
-1. Open the required project folder.
-2. Open its Jupyter Notebook (`.ipynb`) in Google Colab.
-3. Install the required dependencies.
-4. Run the notebook cells in sequence.
-5. Review the generated outputs, evaluation metrics and visualizations.
-
-**Dependencies:** See [`requirements.txt`](requirements.txt).
-
-## 📜 Academic Integrity & AI Use
-
-All project work is documented through notebooks, evaluation results and reports. AI assistance, where used, is disclosed in [`AI_DISCLOSURE.md`](AI_DISCLOSURE.md).
+| Category | Tools & Technologies |
+|:--|:--|
+| Language | Python |
+| Data Analysis | NumPy, Pandas |
+| Visualization | Matplotlib, Seaborn |
+| Machine Learning | Scikit-learn |
+| NLP | NLTK, TF-IDF |
+| Deep Learning | PyTorch |
+| Transformers | Hugging Face |
+| Evaluation | BLEU, chrF, ROC-AUC, F1 |
 
 ---
 
-<p align="center">
-  <b>AI-101 | Machine Learning Assignment</b><br/>
-  <sub>Department of Intelligent Systems · The University of Lahore</sub><br/>
-  <sub>Submitted by Mubeen Murtaza · 70176834</sub>
-</p>
+## ◈ REPRODUCIBILITY
+
+Clone the repository:
+
+```bash
+git clone https://github.com/70176834-mubeenmurtaza/AI101-ML-Assignment-70176834.git
+cd AI101-ML-Assignment-70176834
+```
+
+Install dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+Launch Jupyter Notebook:
+
+```bash
+jupyter notebook
+```
+
+Open the required project folder and run its notebook.
+
+---
+
+## ◈ RESEARCHER PROFILE
+
+| Detail | Information |
+|:--|:--|
+| **Researcher** | Mubeen Murtaza |
+| **Roll Number** | 70176834 |
+| **Program** | BS Embedded Systems |
+| **Section** | C |
+| **Department** | Intelligent Systems |
+| **University** | University of Lahore |
+| **Course** | AI-101 Machine Learning |
+| **Semester** | Fall 2026 |
+
+---
+
+<div align="center">
+
+### BUILT WITH CURIOSITY. TRAINED WITH DATA.
+
+**MACHINE LEARNING · DEEP LEARNING · INTELLIGENT SYSTEMS**
+
+[GitHub Repository](https://github.com/70176834-mubeenmurtaza/AI101-ML-Assignment-70176834) · [Final Release v1.0](https://github.com/70176834-mubeenmurtaza/AI101-ML-Assignment-70176834/releases/tag/v1.0-final)
+
+</div>
