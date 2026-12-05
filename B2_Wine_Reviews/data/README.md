@@ -1,0 +1,1 @@
+Dataset: Wine Reviews / Wine Enthusiast, Kaggle dataset `zynicide/wine-reviews`. Required file: `winemag-data-130k-v2.csv`. Place the downloaded CSV in this folder. Do not commit the raw dataset.
