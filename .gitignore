@@ -10,3 +10,13 @@ env/
 *.pt
 *.pkl
 *.joblib
+
+# Keep dataset instructions, but do not commit downloaded datasets
+**/data/*
+!**/data/README.md
+# Training artifacts and checkpoints
+*.pt
+*.pth
+*.h5
+*.pkl
+*.joblib
