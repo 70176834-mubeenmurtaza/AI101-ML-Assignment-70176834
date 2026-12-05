@@ -17,10 +17,19 @@ BS Embedded Systems | University of Lahore
 
 ## PROJECT OVERVIEW
 
-Nine task folders are organised across the three assignment pools. The notebooks are reproducible starting points; run them in the stated environment to generate fresh outputs and metrics.
+**Graded tasks:** A1, B1 and C1 (one from each pool). **Bonus tasks attempted:** A2, A3, B2, B3, C2 and C3. The bonus notebooks are implementation drafts and must be executed and checked before the reports can be finalised.
 
-| Task | Project | Domain |
-|:--|:--|:--|
+| Task | Project | Category | Status |
+|:--|:--|:--|:--|
+| A1 | Breast Cancer Diagnosis | Classification | Graded task |
+| A2 | Concrete Strength Prediction | Regression | Bonus notebook |
+| A3 | Dry Bean Variety Recognition | Multiclass classification | Bonus notebook |
+| B1 | Fake Job Postings Detection | Text + structured classification | Graded task |
+| B2 | Wine Critic Score Prediction | Text + metadata regression | Bonus notebook |
+| B3 | Clothing Review Rating Prediction | Ordinal classification | Bonus notebook |
+| C1 | English-to-Urdu Translation | Neural machine translation | Graded task |
+| C2 | BBC News Summarisation (XSum) | Abstractive summarisation | Bonus notebook |
+| C3 | Flickr8k Image Captioning | Image-to-text | Bonus notebook |
 | A1 | Breast Cancer Diagnosis | Classification |
 | A2 | Concrete Strength Prediction | Regression |
 | A3 | Dry Bean Variety Recognition | Multiclass classification |
@@ -83,6 +92,10 @@ Image-level data split, frozen ResNet-50 feature extraction and LSTM caption dec
 [Open C3](C3_Flickr8k_Image_Captioning/)
 
 ---
+
+## REPORT AND EXECUTION STATUS
+
+The assignment requires one executed notebook and one two-page double-column PDF report for each task. The notebooks for all nine tasks are present, but the six bonus notebooks added during this work have not yet been run end-to-end. Their final metric tables, plots and PDF reports are therefore **pending execution**; no unverified scores are claimed. Run each notebook, save outputs, verify results, then prepare the corresponding report PDFs. Do not submit this repository as nine completed reports until those steps are done.
 
 ## TECHNOLOGY & TOOLS
 
