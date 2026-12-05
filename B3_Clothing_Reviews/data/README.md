@@ -1,0 +1,1 @@
+Dataset: Women's E-Commerce Clothing Reviews, Kaggle dataset `nicapotato/womens-ecommerce-clothing-reviews`. Place the CSV as `Womens Clothing E-Commerce Reviews.csv` in this folder. Raw data is not committed. Leakage prevention: Recommended IND must not be used as an input feature.
