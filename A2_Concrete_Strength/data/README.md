@@ -1,0 +1,1 @@
+Dataset: UCI Concrete Compressive Strength (ID 165). The notebook retrieves it with `ucimlrepo.fetch_ucirepo(id=165)`. Dataset source: https://archive.ics.uci.edu/dataset/165/concrete+compressive+strength
