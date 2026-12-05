@@ -17,91 +17,70 @@ BS Embedded Systems | University of Lahore
 
 ## PROJECT OVERVIEW
 
-Three applied machine learning projects covering classification, fraud detection and neural machine translation.
+Nine task folders are organised across the three assignment pools. The notebooks are reproducible starting points; run them in the stated environment to generate fresh outputs and metrics.
 
-| PROJECT | DOMAIN | BEST RESULT |
-|:--|:--|--:|
-| **01 · Breast Cancer Diagnosis** | Healthcare · Classification | **97.37% Accuracy** |
-| **02 · Fake Job Detection** | NLP · Fraud Detection | **99.03% Accuracy** |
-| **03 · English → Urdu Translation** | Neural Machine Translation | **25.54 BLEU** |
+| Task | Project | Domain |
+|:--|:--|:--|
+| A1 | Breast Cancer Diagnosis | Classification |
+| A2 | Concrete Strength Prediction | Regression |
+| A3 | Dry Bean Variety Recognition | Multiclass classification |
+| B1 | Fake Job Postings Detection | Text + structured fraud classification |
+| B2 | Wine Critic Score Prediction | Text + metadata regression |
+| B3 | Clothing Review Rating Prediction | Ordinal review classification |
+| C1 | English-to-Urdu Translation | Neural machine translation |
+| C2 | BBC News Summarisation (XSum) | Abstractive summarisation |
+| C3 | Flickr8k Image Captioning | Image-to-text |
 
----
+## TASK A — NUMERICAL DATA
 
-## 01 — BREAST CANCER DIAGNOSIS
+### A1 — Breast Cancer Diagnosis
+Logistic Regression, SVM and Random Forest; stratified evaluation and ROC analysis. Reported test accuracy in the existing project: 97.37%.
 
-**Machine Learning for Medical Classification**
+[Open A1](A1_Breast_Cancer/)
 
-Developed classification models to distinguish malignant and benign breast cancer cases using diagnostic features.
+### A2 — Concrete Compressive Strength
+UCI Concrete dataset; EDA, feature engineering, regression baselines, cross-validation, tuning and MAE/RMSE/R² evaluation.
 
-**Models:** Logistic Regression · SVM · Random Forest
+[Open A2](A2_Concrete_Strength/)
 
-**Methodology**
-- Exploratory Data Analysis
-- Feature scaling and selection
-- Stratified cross-validation
-- Hyperparameter optimization
-- Classification and ROC evaluation
+### A3 — Dry Bean Variety Recognition
+UCI Dry Bean dataset; stratified 70/15/15 split, Logistic Regression, RBF SVM, Random Forest, class-weight comparison and PCA dimensionality study.
 
-| Metric | Score |
-|:--|--:|
-| Accuracy | 97.37% |
-| Precision | 97.56% |
-| Recall | 95.24% |
-| F1-Score | 96.39% |
-| ROC-AUC | 99.54% |
+[Open A3](A3_Dry_Bean/)
 
-[VIEW PROJECT →](A1_Breast_Cancer/)
+## TASK B — MIXED TEXT AND STRUCTURED DATA
 
----
+### B1 — Fake Job Postings
+TF-IDF and structured features with class-imbalance handling and fraud-class evaluation. Existing project reports test accuracy 99.03% and fraud F1 89.34%.
 
-## 02 — FAKE JOB POSTINGS DETECTION
+[Open B1](B1_Fake_Job_Postings/)
 
-**Intelligent Detection of Online Employment Scams**
+### B2 — Wine Critic Score Prediction
+Deduplication before splitting; metadata-only, text-only and combined feature ablations; regression metrics and residual analysis.
 
-Built a machine learning pipeline to identify fraudulent job advertisements using textual and structured information.
+[Open B2](B2_Wine_Reviews/)
 
-**Models:** Logistic Regression · Linear SVM · Complement Naive Bayes
+### B3 — Clothing Review Rating Prediction
+Five-class star rating prediction; leakage-safe features (Recommended IND excluded), text/structured ablation, class weighting and three-class reframing.
 
-**Methodology**
-- Text preprocessing and TF-IDF
-- Word unigram and bigram features
-- Structured feature engineering
-- Class imbalance handling
-- Precision-recall and ROC evaluation
+[Open B3](B3_Clothing_Reviews/)
 
-| Metric | Score |
-|:--|--:|
-| Accuracy | 99.03% |
-| Precision | 95.61% |
-| Recall | 83.85% |
-| F1-Score | 89.34% |
+## TASK C — SEQUENCE AND IMAGE DATA
 
-[VIEW PROJECT →](B1_Fake_Job_Postings/)
+### C1 — English-to-Urdu Neural Machine Translation
+Custom GRU encoder-decoder with attention compared with pretrained MarianMT. Existing project reports BLEU/chrF evaluations.
 
----
+[Open C1](C1_English_Urdu_Translation/)
 
-## 03 — ENGLISH TO URDU NEURAL MACHINE TRANSLATION
+### C2 — BBC News Summarisation
+XSum dataset, Lead-1 baseline, custom GRU attention model and fine-tuned T5-small. Run on a GPU runtime and record actual training time and metrics.
 
-**Sequence Learning with Attention Mechanisms**
+[Open C2](C2_XSum_Summarisation/)
 
-Implemented a neural translation system and compared a custom GRU architecture with a pretrained transformer-based translation model.
+### C3 — Flickr8k Image Captioning
+Image-level data split, frozen ResNet-50 feature extraction and LSTM caption decoder. GPU runtime recommended.
 
-**Models:** GRU Encoder–Decoder · Bahdanau Attention · MarianMT
-
-**Methodology**
-- Parallel corpus preparation
-- Text cleaning and tokenization
-- Sequence modelling
-- Greedy and beam search decoding
-- BLEU and chrF evaluation
-- Attention visualization
-
-| Model | BLEU | chrF |
-|:--|--:|--:|
-| Custom GRU | 2.01 | 13.54 |
-| MarianMT | **25.54** | **46.24** |
-
-[VIEW PROJECT →](C1_English_Urdu_Translation/)
+[Open C3](C3_Flickr8k_Image_Captioning/)
 
 ---
 
@@ -128,13 +107,19 @@ AI101-ML-Assignment-70176834/
 │   ├── report/
 │   └── A1_Breast_Cancer_Diagnosis.ipynb
 │
+├── A2_Concrete_Strength/
+├── A3_Dry_Bean/
 ├── B1_Fake_Job_Postings/
+├── B2_Wine_Reviews/
+├── B3_Clothing_Reviews/
 │   ├── data/
 │   ├── figures/
 │   ├── report/
 │   └── B1_Fake_Job_Postings.ipynb
 │
 ├── C1_English_Urdu_Translation/
+├── C2_XSum_Summarisation/
+├── C3_Flickr8k_Image_Captioning/
 │   ├── data/
 │   ├── figures/
 │   ├── report/
