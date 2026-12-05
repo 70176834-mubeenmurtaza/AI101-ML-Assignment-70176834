@@ -11,3 +11,9 @@ sentencepiece
 sacrebleu
 evaluate
 torch
+torchvision
+Pillow
+nltk
+rouge-score
+ucimlrepo
+accelerate
