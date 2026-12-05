@@ -1,0 +1,1 @@
+XSum is loaded from Hugging Face with `load_dataset("EdinburghNLP/xsum")`; the notebook samples official train/validation/test splits with seed 42. Dataset card: https://huggingface.co/datasets/EdinburghNLP/xsum. No data files are committed.
