@@ -1,0 +1,42 @@
+{
+  "task": "B3 Clothing Review Rating Prediction",
+  "dataset": "Women's Clothing E-Commerce Reviews",
+  "rows": 23486,
+  "columns": 11,
+  "split": {
+    "train": 16440,
+    "validation": 3523,
+    "test": 3523,
+    "method": "stratified 70/15/15",
+    "random_state": 42
+  },
+  "target_counts": {
+    "1": 842,
+    "2": 1565,
+    "3": 2871,
+    "4": 5077,
+    "5": 13131
+  },
+  "model": "Class-weighted LogisticRegression(C=2.0, solver='lbfgs')",
+  "feature_sets": {
+    "metadata_only": {
+      "accuracy": 0.2932,
+      "macro_f1": 0.2167,
+      "weighted_f1": 0.3353,
+      "ordinal_mae": 1.4871
+    },
+    "text_only": {
+      "accuracy": 0.6145,
+      "macro_f1": 0.4513,
+      "weighted_f1": 0.6185,
+      "ordinal_mae": 0.482
+    },
+    "combined": {
+      "accuracy": 0.6148,
+      "macro_f1": 0.4472,
+      "weighted_f1": 0.6192,
+      "ordinal_mae": 0.4845
+    }
+  },
+  "note": "Baseline execution results. Not a tuned/final model selection."
+}
