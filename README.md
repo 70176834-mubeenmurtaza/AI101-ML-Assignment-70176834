@@ -30,15 +30,6 @@ BS Embedded Systems | University of Lahore
 | C1 | English-to-Urdu Translation | Neural machine translation | Graded task |
 | C2 | BBC News Summarisation (XSum) | Abstractive summarisation | Bonus notebook |
 | C3 | Flickr8k Image Captioning | Image-to-text | Bonus notebook |
-| A1 | Breast Cancer Diagnosis | Classification |
-| A2 | Concrete Strength Prediction | Regression |
-| A3 | Dry Bean Variety Recognition | Multiclass classification |
-| B1 | Fake Job Postings Detection | Text + structured fraud classification |
-| B2 | Wine Critic Score Prediction | Text + metadata regression |
-| B3 | Clothing Review Rating Prediction | Ordinal review classification |
-| C1 | English-to-Urdu Translation | Neural machine translation |
-| C2 | BBC News Summarisation (XSum) | Abstractive summarisation |
-| C3 | Flickr8k Image Captioning | Image-to-text |
 
 ## TASK A — NUMERICAL DATA
 
