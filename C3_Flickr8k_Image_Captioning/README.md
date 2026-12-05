@@ -1,0 +1,3 @@
+# C3 — Flickr8k Image Captioning
+
+Place Flickr8k images under `data/Flickr8k/Images/` and captions file at `data/Flickr8k/captions.txt`. Notebook splits by image (6,000/1,000/1,091), builds a vocabulary with minimum frequency 5, extracts frozen ResNet-50 features, trains an image-feature + LSTM caption decoder, and evaluates corpus BLEU-1..4. Intended for a GPU runtime. Complete the second required variation (alternate CNN or spatial attention) and beam search widths 3/5 before final submission; these are not yet implemented in the current notebook.
