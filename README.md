@@ -17,19 +17,19 @@ BS Embedded Systems | University of Lahore
 
 ## PROJECT OVERVIEW
 
-**Graded tasks:** A1, B1 and C1 (one from each pool). **Bonus tasks attempted:** A2, A3, B2, B3, C2 and C3. B2 and B3 have saved evaluation results; A2 has a verified executed notebook and report. B2 and B3 have saved evaluation results and reports. A3 has an executed notebook with saved outputs and a results-based Markdown report; its required PDF export is still pending. C2 remains unexecuted and needs a successful run plus PDF report. C3 needs the Flickr8k images and captions before it can be run and reported.
+**Graded tasks:** A1, B1 and C1 (one from each pool). **Bonus tasks attempted:** A2, A3, B2, B3, C2 and C3. B2 and B3 have saved evaluation results; A2 has a verified executed notebook and report. B2 and B3 have saved evaluation results and reports. A3 has an executed notebook with saved outputs and a results-based Markdown report; a separate PDF export is available outside the repository. C2 and C3 notebooks have been prepared and repaired, but their final metrics and PDF reports still require actual execution.
 
 | Task | Project | Category | Status |
 |:--|:--|:--|:--|
 | A1 | Breast Cancer Diagnosis | Classification | Graded task |
 | A2 | Concrete Strength Prediction | Regression | Executed notebook + PDF report |
-| A3 | Dry Bean Variety Recognition | Multiclass classification | Executed notebook + Markdown report; PDF pending |
+| A3 | Dry Bean Variety Recognition | Multiclass classification | Executed notebook + Markdown report; PDF export available separately |
 | B1 | Fake Job Postings Detection | Text + structured classification | Graded task |
 | B2 | Wine Critic Score Prediction | Text + metadata regression | Results + PDF report |
 | B3 | Clothing Review Rating Prediction | Ordinal classification | Results + PDF report |
 | C1 | English-to-Urdu Translation | Neural machine translation | Graded task |
-| C2 | BBC News Summarisation (XSum) | Abstractive summarisation | Notebook prepared; execution + report pending |
-| C3 | Flickr8k Image Captioning | Image-to-text | Notebook prepared; dataset + execution + report pending |
+| C2 | BBC News Summarisation (XSum) | Abstractive summarisation | Notebook repaired; execution + report pending |
+| C3 | Flickr8k Image Captioning | Image-to-text | Notebook repaired; automatic dataset download; execution + report pending |
 
 ## TASK A — NUMERICAL DATA
 
@@ -73,12 +73,12 @@ Custom GRU encoder-decoder with attention compared with pretrained MarianMT. Exi
 [Open C1](C1_English_Urdu_Translation/)
 
 ### C2 — BBC News Summarisation
-XSum dataset, Lead-1 baseline, custom GRU attention model and fine-tuned T5-small. Run on a GPU runtime and record actual training time and metrics.
+XSum dataset pilot (500/100/100), Lead-1 baseline, custom GRU attention model and pretrained T5-small inference (not fine-tuned). Run on a free CPU/GPU runtime and record actual metrics.
 
 [Open C2](C2_XSum_Summarisation/)
 
 ### C3 — Flickr8k Image Captioning
-Image-level data split, frozen ResNet-50 feature extraction and LSTM caption decoder. GPU runtime recommended.
+Image-level data split, frozen ResNet-18 and EfficientNet-B0 feature extraction, LSTM caption decoder, greedy and beam decoding. Flickr8k downloads automatically; GPU recommended.
 
 [Open C3](C3_Flickr8k_Image_Captioning/)
 
@@ -86,7 +86,7 @@ Image-level data split, frozen ResNet-50 feature extraction and LSTM caption dec
 
 ## REPORT AND EXECUTION STATUS
 
-The assignment requires one executed notebook and one maximum-two-page double-column PDF report for each task. A2 has a verified executed notebook and PDF report. A3 has executed notebook outputs and a Markdown report with test metrics; its PDF export remains pending. B2 and B3 have saved evaluation results and PDF reports. C2 has been reduced to a small free-CPU pilot (500/100/100) with a custom GRU and pretrained T5 inference; it still needs execution and a results-based PDF report. C3 now includes automatic Flickr8k download and a 1,000-image pilot with ResNet-18 and EfficientNet-B0; it still needs execution and a results-based PDF report. No unverified metrics are claimed.
+The assignment requires one executed notebook and one maximum-two-page double-column PDF report for each task. A1, B1 and C1 are the three graded tasks and each has a notebook and PDF report in the repository. A2 has a verified executed notebook and PDF report. A3 has executed notebook outputs and a results-based Markdown report; its PDF export is available separately. B2 and B3 have saved evaluation results and PDF reports. C2 is a 500/100/100 pilot with a custom GRU and pretrained T5-small inference; C3 is a 1,000-image Flickr8k pilot with ResNet-18 and EfficientNet-B0. Both bonus notebooks have been repaired/prepared but still require runtime execution and results-based PDF reports. No unverified metrics are claimed.
 
 ## TECHNOLOGY & TOOLS
 
