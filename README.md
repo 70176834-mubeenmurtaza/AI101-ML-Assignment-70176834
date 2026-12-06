@@ -17,16 +17,16 @@ BS Embedded Systems | University of Lahore
 
 ## PROJECT OVERVIEW
 
-**Graded tasks:** A1, B1 and C1 (one from each pool). **Bonus tasks attempted:** A2, A3, B2, B3, C2 and C3. B2 and B3 have saved evaluation results; A2, A3, and C2 still require a verified run, and C3 requires the Flickr8k image/caption dataset before execution.
+**Graded tasks:** A1, B1 and C1 (one from each pool). **Bonus tasks attempted:** A2, A3, B2, B3, C2 and C3. B2 and B3 have saved evaluation results; A2 has a verified executed notebook and report. B2 and B3 have saved evaluation results and reports. A3 and C2 still require end-to-end execution; C3 requires the Flickr8k image/caption dataset before execution.
 
 | Task | Project | Category | Status |
 |:--|:--|:--|:--|
 | A1 | Breast Cancer Diagnosis | Classification | Graded task |
-| A2 | Concrete Strength Prediction | Regression | Bonus notebook |
+| A2 | Concrete Strength Prediction | Regression | Executed notebook + PDF report |
 | A3 | Dry Bean Variety Recognition | Multiclass classification | Bonus notebook |
 | B1 | Fake Job Postings Detection | Text + structured classification | Graded task |
-| B2 | Wine Critic Score Prediction | Text + metadata regression | Bonus notebook |
-| B3 | Clothing Review Rating Prediction | Ordinal classification | Bonus notebook |
+| B2 | Wine Critic Score Prediction | Text + metadata regression | Results + PDF report |
+| B3 | Clothing Review Rating Prediction | Ordinal classification | Results + PDF report |
 | C1 | English-to-Urdu Translation | Neural machine translation | Graded task |
 | C2 | BBC News Summarisation (XSum) | Abstractive summarisation | Bonus notebook |
 | C3 | Flickr8k Image Captioning | Image-to-text | Bonus notebook |
@@ -86,7 +86,7 @@ Image-level data split, frozen ResNet-50 feature extraction and LSTM caption dec
 
 ## REPORT AND EXECUTION STATUS
 
-The assignment requires one executed notebook and one two-page double-column PDF report for each task. The notebooks for all nine tasks are present, but the six bonus notebooks added during this work have not yet been run end-to-end. Their final metric tables, plots and PDF reports are therefore **pending execution**; no unverified scores are claimed. Run each notebook, save outputs, verify results, then prepare the corresponding report PDFs. Do not submit this repository as nine completed reports until those steps are done.
+The assignment requires one executed notebook and one maximum-two-page double-column PDF report for each task. A2 has a verified executed notebook and report. B2 and B3 have saved evaluation results and their PDF reports. A3 and C2 still need verified end-to-end notebook execution and reports. C3 cannot be run until the Flickr8k images and captions are available; its notebook and report must then be executed/prepared from actual outputs. No unverified metrics are claimed.
 
 ## TECHNOLOGY & TOOLS
 
