@@ -1,0 +1,37 @@
+{
+  "dataset_rows_original": 129971,
+  "dataset_rows_after_deduplication": 119978,
+  "duplicates_removed": 9993,
+  "split": {
+    "train": 95982,
+    "validation": 11998,
+    "test": 11998
+  },
+  "selected_model": "Ridge(alpha=2.0), combined TF-IDF + metadata",
+  "test_metrics": {
+    "MAE": 1.1319771118767195,
+    "RMSE": 1.4414248832701064,
+    "R2": 0.7789623807543117
+  },
+  "test_ablation": [
+    {
+      "features": "metadata",
+      "MAE": 1.6464414653,
+      "RMSE": 2.0860562311,
+      "R2": 0.5370498958
+    },
+    {
+      "features": "text",
+      "MAE": 1.2989004548,
+      "RMSE": 1.6522195584,
+      "R2": 0.7095859108
+    },
+    {
+      "features": "combined",
+      "MAE": 1.1319771119,
+      "RMSE": 1.4414248833,
+      "R2": 0.7789623808
+    }
+  ],
+  "note": "Executed Ridge regression comparison. SGD and Random Forest candidates in the repository notebook were not completed in this runtime."
+}
