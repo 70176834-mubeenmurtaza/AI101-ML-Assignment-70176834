@@ -1,3 +1,5 @@
 # C2 — XSum Abstractive Summarisation
 
-Dataset: Hugging Face `EdinburghNLP/xsum`. The notebook samples 20k/1k/1k from official splits, reports corpus statistics and Lead-1 ROUGE, trains a custom GRU attention encoder-decoder and fine-tunes T5-small. Intended for Google Colab GPU. Record actual GPU and training time after execution. Do not claim results until executed.
+Dataset: Hugging Face `EdinburghNLP/xsum`. The notebook uses streaming to sample 500 training, 100 validation, and 100 test examples. It reports dataset statistics and Lead-1 ROUGE, trains a compact custom GRU attention encoder-decoder for one epoch, and evaluates pretrained T5-small without fine-tuning. This pilot is intentionally sized for a free CPU runtime; it is not a full-corpus benchmark.
+
+Open the notebook in Colab and use Runtime → Change runtime type → CPU (free). Run all cells in order. First run downloads the dataset and T5-small model, so internet access is required. Save the executed notebook with outputs. The repository currently contains no verified C2 metric outputs or final PDF report; create the report only after running the notebook and copying its actual ROUGE values.
