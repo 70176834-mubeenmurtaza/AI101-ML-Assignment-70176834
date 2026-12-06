@@ -17,7 +17,7 @@ BS Embedded Systems | University of Lahore
 
 ## PROJECT OVERVIEW
 
-**Graded tasks:** A1, B1 and C1 (one from each pool). **Bonus tasks attempted:** A2, A3, B2, B3, C2 and C3. The bonus notebooks are implementation drafts and must be executed and checked before the reports can be finalised.
+**Graded tasks:** A1, B1 and C1 (one from each pool). **Bonus tasks attempted:** A2, A3, B2, B3, C2 and C3. B2 and B3 have saved evaluation results; A2, A3, and C2 still require a verified run, and C3 requires the Flickr8k image/caption dataset before execution.
 
 | Task | Project | Category | Status |
 |:--|:--|:--|:--|
@@ -56,7 +56,7 @@ TF-IDF and structured features with class-imbalance handling and fraud-class eva
 [Open B1](B1_Fake_Job_Postings/)
 
 ### B2 — Wine Critic Score Prediction
-Deduplication before splitting; metadata-only, text-only and combined feature ablations; regression metrics and residual analysis.
+Deduplication before splitting; metadata-only, text-only and combined feature ablations. Executed Ridge baseline results are saved in `B2_Wine_Reviews/report/B2_results.json` (MAE 1.132, RMSE 1.441, R² 0.779).
 
 [Open B2](B2_Wine_Reviews/)
 
