@@ -41,7 +41,7 @@ Logistic Regression, SVM and Random Forest; stratified evaluation and ROC analys
 ### A2 — Concrete Compressive Strength
 UCI Concrete dataset; EDA, feature engineering, regression baselines, cross-validation, tuning and MAE/RMSE/R² evaluation.
 
-[Open A2](A2_Concrete_Strength/)
+[Open A2](A2_Concrete_Strength/) · [A2 PDF report](A2_Concrete_Strength/report/70176834_A2_Concrete_Strength_Report.pdf)
 
 ### A3 — Dry Bean Variety Recognition
 UCI Dry Bean dataset; stratified 70/15/15 split, Logistic Regression, RBF SVM, Random Forest, class-weight comparison and PCA dimensionality study.
@@ -58,12 +58,12 @@ TF-IDF and structured features with class-imbalance handling and fraud-class eva
 ### B2 — Wine Critic Score Prediction
 Deduplication before splitting; metadata-only, text-only and combined feature ablations. Executed Ridge baseline results are saved in `B2_Wine_Reviews/report/B2_results.json` (MAE 1.132, RMSE 1.441, R² 0.779).
 
-[Open B2](B2_Wine_Reviews/)
+[Open B2](B2_Wine_Reviews/) · [B2 PDF report](B2_Wine_Reviews/report/70176834_B2_Wine_Reviews_Report.pdf)
 
 ### B3 — Clothing Review Rating Prediction
 Five-class star rating prediction; leakage-safe features (Recommended IND excluded), text/structured ablation, class weighting and three-class reframing.
 
-[Open B3](B3_Clothing_Reviews/)
+[Open B3](B3_Clothing_Reviews/) · [B3 PDF report](B3_Clothing_Reviews/report/70176834_B3_Clothing_Reviews_Report.pdf)
 
 ## TASK C — SEQUENCE AND IMAGE DATA
 
