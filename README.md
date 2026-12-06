@@ -86,7 +86,7 @@ Image-level data split, frozen ResNet-50 feature extraction and LSTM caption dec
 
 ## REPORT AND EXECUTION STATUS
 
-The assignment requires one executed notebook and one maximum-two-page double-column PDF report for each task. A2 has a verified executed notebook and PDF report. A3 has executed notebook outputs and a Markdown report with test metrics; its PDF export remains pending. B2 and B3 have saved evaluation results and PDF reports. C2 needs end-to-end execution and a PDF report. C3 cannot be run until the Flickr8k images and captions are supplied; it then needs execution and a PDF report. No unverified metrics are claimed.
+The assignment requires one executed notebook and one maximum-two-page double-column PDF report for each task. A2 has a verified executed notebook and PDF report. A3 has executed notebook outputs and a Markdown report with test metrics; its PDF export remains pending. B2 and B3 have saved evaluation results and PDF reports. C2 has been reduced to a small free-CPU pilot (500/100/100) with a custom GRU and pretrained T5 inference; it still needs execution and a results-based PDF report. C3 now includes automatic Flickr8k download and a 1,000-image pilot with ResNet-18 and EfficientNet-B0; it still needs execution and a results-based PDF report. No unverified metrics are claimed.
 
 ## TECHNOLOGY & TOOLS
 
