@@ -17,19 +17,19 @@ BS Embedded Systems | University of Lahore
 
 ## PROJECT OVERVIEW
 
-**Graded tasks:** A1, B1 and C1 (one from each pool). **Bonus tasks attempted:** A2, A3, B2, B3, C2 and C3. A2 has a verified executed notebook and PDF report. A3 has an executed notebook, results-based Markdown report and PDF report. B2 and B3 have saved evaluation results and PDF reports. C2 and C3 notebooks and generated PDF reports are present; the C3 notebook currently needs to be re-uploaded with saved execution outputs.
+**Graded tasks:** A1, B1 and C1 (one from each pool). **Bonus tasks attempted:** A2, A3, B2, B3, C2 and C3. A2 has a verified executed notebook and PDF report. A3 has an executed notebook, results-based Markdown report and PDF report. B2 and B3 have saved evaluation results and PDF reports. C2 has a notebook with saved execution outputs and a PDF report. C3 has its notebook and PDF report, but the committed notebook still needs saved execution outputs.
 
 | Task | Project | Category | Status |
 |:--|:--|:--|:--|
 | A1 | Breast Cancer Diagnosis | Classification | Graded task |
 | A2 | Concrete Strength Prediction | Regression | Executed notebook + PDF report |
-| A3 | Dry Bean Variety Recognition | Multiclass classification | Executed notebook + Markdown report; PDF export not in repository |
+| A3 | Dry Bean Variety Recognition | Multiclass classification | Executed notebook + Markdown + PDF report |
 | B1 | Fake Job Postings Detection | Text + structured classification | Graded task |
 | B2 | Wine Critic Score Prediction | Text + metadata regression | Results + PDF report |
 | B3 | Clothing Review Rating Prediction | Ordinal classification | Results + PDF report |
 | C1 | English-to-Urdu Translation | Neural machine translation | Graded task |
-| C2 | BBC News Summarisation (XSum) | Abstractive summarisation | Notebook + PDF report present; latest executed outputs still need upload |
-| C3 | Flickr8k Image Captioning | Image-to-text | Notebook + PDF report present; check saved outputs |
+| C2 | BBC News Summarisation (XSum) | Abstractive summarisation | Executed notebook with saved outputs + PDF report |
+| C3 | Flickr8k Image Captioning | Image-to-text | Notebook + PDF report; execution outputs still need saving |
 
 ## TASK A — NUMERICAL DATA
 
@@ -73,12 +73,12 @@ Custom GRU encoder-decoder with attention compared with pretrained MarianMT. Exi
 [Open C1](C1_English_Urdu_Translation/)
 
 ### C2 — BBC News Summarisation
-XSum dataset pilot (500 training / 100 validation / 100 test examples), Lead-1 baseline, custom GRU attention model and pretrained T5-small inference (not fine-tuned). The notebook was run in Google Colab and includes a results-based PDF report-generation cell.
+XSum dataset pilot (500 training / 100 validation / 100 test examples), Lead-1 baseline, custom GRU attention model and pretrained T5-small inference (not fine-tuned). The committed notebook contains saved cell outputs and includes a results-based PDF report-generation cell.
 
 [Open C2](C2_XSum_Summarisation/)
 
 ### C3 — Flickr8k Image Captioning
-1,000-image Flickr8k pilot, image-level data split, frozen ResNet-18 and EfficientNet-B0 feature extraction, LSTM caption decoder, and greedy/beam decoding. The notebook was run in Google Colab and includes a results-based PDF report-generation cell.
+1,000-image Flickr8k pilot, image-level data split, frozen ResNet-18 and EfficientNet-B0 feature extraction, LSTM caption decoder, and greedy/beam decoding. The notebook includes the pilot pipeline and a results-based PDF report-generation cell; the committed copy still needs saved execution outputs.
 
 [Open C3](C3_Flickr8k_Image_Captioning/)
 
@@ -92,7 +92,7 @@ The assignment requires an executed notebook and a maximum-two-page, double-colu
 - **A2:** executed notebook and PDF report are present.
 - **A3:** executed notebook, results-based Markdown report and PDF report are present.
 - **B2 and B3:** saved evaluation results and PDF reports are present.
-- **C2:** notebook contains saved cell outputs and its PDF report is present. **C3:** PDF report is present, but the committed notebook currently has no saved cell outputs; upload the executed Colab `.ipynb` before submission. **A3:** a PDF report has been prepared locally; add it to `A3_Dry_Bean/report/`.
+- **C2:** notebook contains saved cell outputs and its PDF report is present. **C3:** PDF report is present, but the committed notebook currently has no saved cell outputs; the executed Colab `.ipynb` is still required before submission.
 
 No C2/C3 metric values are stated here because the actual result values have not yet been added to the repository.
 
