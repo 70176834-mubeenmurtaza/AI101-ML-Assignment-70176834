@@ -17,7 +17,7 @@ BS Embedded Systems | University of Lahore
 
 ## PROJECT OVERVIEW
 
-**Graded tasks:** A1, B1 and C1 (one from each pool). **Bonus tasks attempted:** A2, A3, B2, B3, C2 and C3. A2 has a verified executed notebook and PDF report. A3 has executed notebook outputs and a results-based Markdown report. B2 and B3 have saved evaluation results and PDF reports. C2 and C3 were run successfully in Google Colab, and their report-generation cells were completed; their executed notebooks and generated PDF reports still need to be uploaded to this repository.
+**Graded tasks:** A1, B1 and C1 (one from each pool). **Bonus tasks attempted:** A2, A3, B2, B3, C2 and C3. A2 has a verified executed notebook and PDF report. A3 has an executed notebook and a results-based Markdown report; a PDF export is still to be added. B2 and B3 have saved evaluation results and PDF reports. C2 and C3 notebooks and their generated PDF reports are present in this repository; verify that the committed notebooks include the latest Colab outputs before final submission.
 
 | Task | Project | Category | Status |
 |:--|:--|:--|:--|
@@ -28,8 +28,8 @@ BS Embedded Systems | University of Lahore
 | B2 | Wine Critic Score Prediction | Text + metadata regression | Results + PDF report |
 | B3 | Clothing Review Rating Prediction | Ordinal classification | Results + PDF report |
 | C1 | English-to-Urdu Translation | Neural machine translation | Graded task |
-| C2 | BBC News Summarisation (XSum) | Abstractive summarisation | Run in Colab; executed notebook + PDF upload pending |
-| C3 | Flickr8k Image Captioning | Image-to-text | Run in Colab; executed notebook + PDF upload pending |
+| C2 | BBC News Summarisation (XSum) | Abstractive summarisation | Notebook + PDF report present; verify latest executed outputs |
+| C3 | Flickr8k Image Captioning | Image-to-text | Notebook + PDF report present; verify latest executed outputs |
 
 ## TASK A — NUMERICAL DATA
 
@@ -90,9 +90,9 @@ The assignment requires an executed notebook and a maximum-two-page, double-colu
 
 - **A1, B1 and C1:** graded-task notebooks and PDF reports are present in the repository.
 - **A2:** executed notebook and PDF report are present.
-- **A3:** executed notebook outputs and a results-based Markdown report are present; its PDF export is not in this repository.
+- **A3:** notebook and results-based Markdown report are present; its PDF export still needs to be added.
 - **B2 and B3:** saved evaluation results and PDF reports are present.
-- **C2 and C3:** both notebooks were run in Google Colab, and their PDF report-generation cells were completed. The executed notebooks (with outputs) and generated PDFs still need to be uploaded to their respective `report/` folders in GitHub.
+- **C2 and C3:** notebook files and generated PDF reports are present in their project folders. Before submission, confirm that the committed notebooks contain the latest executed Colab outputs.
 
 No C2/C3 metric values are stated here because the actual result values have not yet been added to the repository.
 
