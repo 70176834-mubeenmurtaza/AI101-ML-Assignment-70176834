@@ -17,19 +17,19 @@ BS Embedded Systems | University of Lahore
 
 ## PROJECT OVERVIEW
 
-**Graded tasks:** A1, B1 and C1 (one from each pool). **Bonus tasks attempted:** A2, A3, B2, B3, C2 and C3. B2 and B3 have saved evaluation results; A2 has a verified executed notebook and report. B2 and B3 have saved evaluation results and reports. A3 has an executed notebook with saved outputs and a results-based Markdown report; a separate PDF export is available outside the repository. C2 and C3 notebooks have been prepared and repaired, but their final metrics and PDF reports still require actual execution.
+**Graded tasks:** A1, B1 and C1 (one from each pool). **Bonus tasks attempted:** A2, A3, B2, B3, C2 and C3. A2 has a verified executed notebook and PDF report. A3 has executed notebook outputs and a results-based Markdown report. B2 and B3 have saved evaluation results and PDF reports. C2 and C3 were run successfully in Google Colab, and their report-generation cells were completed; their executed notebooks and generated PDF reports still need to be uploaded to this repository.
 
 | Task | Project | Category | Status |
 |:--|:--|:--|:--|
 | A1 | Breast Cancer Diagnosis | Classification | Graded task |
 | A2 | Concrete Strength Prediction | Regression | Executed notebook + PDF report |
-| A3 | Dry Bean Variety Recognition | Multiclass classification | Executed notebook + Markdown report; PDF export available separately |
+| A3 | Dry Bean Variety Recognition | Multiclass classification | Executed notebook + Markdown report; PDF export not in repository |
 | B1 | Fake Job Postings Detection | Text + structured classification | Graded task |
 | B2 | Wine Critic Score Prediction | Text + metadata regression | Results + PDF report |
 | B3 | Clothing Review Rating Prediction | Ordinal classification | Results + PDF report |
 | C1 | English-to-Urdu Translation | Neural machine translation | Graded task |
-| C2 | BBC News Summarisation (XSum) | Abstractive summarisation | Notebook repaired; execution + report pending |
-| C3 | Flickr8k Image Captioning | Image-to-text | Notebook repaired; automatic dataset download; execution + report pending |
+| C2 | BBC News Summarisation (XSum) | Abstractive summarisation | Run in Colab; executed notebook + PDF upload pending |
+| C3 | Flickr8k Image Captioning | Image-to-text | Run in Colab; executed notebook + PDF upload pending |
 
 ## TASK A — NUMERICAL DATA
 
@@ -73,12 +73,12 @@ Custom GRU encoder-decoder with attention compared with pretrained MarianMT. Exi
 [Open C1](C1_English_Urdu_Translation/)
 
 ### C2 — BBC News Summarisation
-XSum dataset pilot (500/100/100), Lead-1 baseline, custom GRU attention model and pretrained T5-small inference (not fine-tuned). Run on a free CPU/GPU runtime and record actual metrics.
+XSum dataset pilot (500 training / 100 validation / 100 test examples), Lead-1 baseline, custom GRU attention model and pretrained T5-small inference (not fine-tuned). The notebook was run in Google Colab and includes a results-based PDF report-generation cell.
 
 [Open C2](C2_XSum_Summarisation/)
 
 ### C3 — Flickr8k Image Captioning
-Image-level data split, frozen ResNet-18 and EfficientNet-B0 feature extraction, LSTM caption decoder, greedy and beam decoding. Flickr8k downloads automatically; GPU recommended.
+1,000-image Flickr8k pilot, image-level data split, frozen ResNet-18 and EfficientNet-B0 feature extraction, LSTM caption decoder, and greedy/beam decoding. The notebook was run in Google Colab and includes a results-based PDF report-generation cell.
 
 [Open C3](C3_Flickr8k_Image_Captioning/)
 
@@ -86,7 +86,15 @@ Image-level data split, frozen ResNet-18 and EfficientNet-B0 feature extraction,
 
 ## REPORT AND EXECUTION STATUS
 
-The assignment requires one executed notebook and one maximum-two-page double-column PDF report for each task. A1, B1 and C1 are the three graded tasks and each has a notebook and PDF report in the repository. A2 has a verified executed notebook and PDF report. A3 has executed notebook outputs and a results-based Markdown report; its PDF export is available separately. B2 and B3 have saved evaluation results and PDF reports. C2 is a 500/100/100 pilot with a custom GRU and pretrained T5-small inference; C3 is a 1,000-image Flickr8k pilot with ResNet-18 and EfficientNet-B0. Both bonus notebooks have been repaired/prepared but still require runtime execution and results-based PDF reports. No unverified metrics are claimed.
+The assignment requires an executed notebook and a maximum-two-page, double-column PDF report for each task.
+
+- **A1, B1 and C1:** graded-task notebooks and PDF reports are present in the repository.
+- **A2:** executed notebook and PDF report are present.
+- **A3:** executed notebook outputs and a results-based Markdown report are present; its PDF export is not in this repository.
+- **B2 and B3:** saved evaluation results and PDF reports are present.
+- **C2 and C3:** both notebooks were run in Google Colab, and their PDF report-generation cells were completed. The executed notebooks (with outputs) and generated PDFs still need to be uploaded to their respective `report/` folders in GitHub.
+
+No C2/C3 metric values are stated here because the actual result values have not yet been added to the repository.
 
 ## TECHNOLOGY & TOOLS
 
@@ -104,31 +112,15 @@ The assignment requires one executed notebook and one maximum-two-page double-co
 
 ```text
 AI101-ML-Assignment-70176834/
-│
 ├── A1_Breast_Cancer/
-│   ├── data/
-│   ├── figures/
-│   ├── report/
-│   └── A1_Breast_Cancer_Diagnosis.ipynb
-│
 ├── A2_Concrete_Strength/
 ├── A3_Dry_Bean/
 ├── B1_Fake_Job_Postings/
 ├── B2_Wine_Reviews/
 ├── B3_Clothing_Reviews/
-│   ├── data/
-│   ├── figures/
-│   ├── report/
-│   └── B1_Fake_Job_Postings.ipynb
-│
 ├── C1_English_Urdu_Translation/
 ├── C2_XSum_Summarisation/
 ├── C3_Flickr8k_Image_Captioning/
-│   ├── data/
-│   ├── figures/
-│   ├── report/
-│   └── AI101_C1_English_to_Urdu_Translation.ipynb
-│
 ├── requirements.txt
 ├── AI_DISCLOSURE.md
 └── README.md
@@ -138,11 +130,8 @@ AI101-ML-Assignment-70176834/
 
 ```bash
 git clone https://github.com/70176834-mubeenmurtaza/AI101-ML-Assignment-70176834.git
-
 cd AI101-ML-Assignment-70176834
-
 pip install -r requirements.txt
-
 jupyter notebook
 ```
 
