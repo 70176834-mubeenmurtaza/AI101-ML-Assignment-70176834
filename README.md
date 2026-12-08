@@ -17,7 +17,7 @@ BS Embedded Systems | University of Lahore
 
 ## PROJECT OVERVIEW
 
-**Graded tasks:** A1, B1 and C1 (one from each pool). **Bonus tasks attempted:** A2, A3, B2, B3, C2 and C3. A2 has a verified executed notebook and PDF report. A3 has an executed notebook and a results-based Markdown report; a PDF export is still to be added. B2 and B3 have saved evaluation results and PDF reports. C2 and C3 notebooks and their generated PDF reports are present in this repository; verify that the committed notebooks include the latest Colab outputs before final submission.
+**Graded tasks:** A1, B1 and C1 (one from each pool). **Bonus tasks attempted:** A2, A3, B2, B3, C2 and C3. A2 has a verified executed notebook and PDF report. A3 has an executed notebook, results-based Markdown report and PDF report. B2 and B3 have saved evaluation results and PDF reports. C2 and C3 notebooks and generated PDF reports are present; the C3 notebook currently needs to be re-uploaded with saved execution outputs.
 
 | Task | Project | Category | Status |
 |:--|:--|:--|:--|
@@ -29,7 +29,7 @@ BS Embedded Systems | University of Lahore
 | B3 | Clothing Review Rating Prediction | Ordinal classification | Results + PDF report |
 | C1 | English-to-Urdu Translation | Neural machine translation | Graded task |
 | C2 | BBC News Summarisation (XSum) | Abstractive summarisation | Notebook + PDF report present; latest executed outputs still need upload |
-| C3 | Flickr8k Image Captioning | Image-to-text | Notebook + PDF report present; verify latest executed outputs |
+| C3 | Flickr8k Image Captioning | Image-to-text | Notebook + PDF report present; check saved outputs |
 
 ## TASK A — NUMERICAL DATA
 
@@ -90,7 +90,7 @@ The assignment requires an executed notebook and a maximum-two-page, double-colu
 
 - **A1, B1 and C1:** graded-task notebooks and PDF reports are present in the repository.
 - **A2:** executed notebook and PDF report are present.
-- **A3:** notebook and results-based Markdown report are present; its PDF export still needs to be added.
+- **A3:** executed notebook, results-based Markdown report and PDF report are present.
 - **B2 and B3:** saved evaluation results and PDF reports are present.
 - **C2:** notebook contains saved cell outputs and its PDF report is present. **C3:** PDF report is present, but the committed notebook currently has no saved cell outputs; upload the executed Colab `.ipynb` before submission. **A3:** a PDF report has been prepared locally; add it to `A3_Dry_Bean/report/`.
 
