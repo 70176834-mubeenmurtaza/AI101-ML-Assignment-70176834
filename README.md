@@ -28,7 +28,7 @@ BS Embedded Systems | University of Lahore
 | B2 | Wine Critic Score Prediction | Text + metadata regression | Results + PDF report |
 | B3 | Clothing Review Rating Prediction | Ordinal classification | Results + PDF report |
 | C1 | English-to-Urdu Translation | Neural machine translation | Graded task |
-| C2 | BBC News Summarisation (XSum) | Abstractive summarisation | Notebook + PDF report present; verify latest executed outputs |
+| C2 | BBC News Summarisation (XSum) | Abstractive summarisation | Notebook + PDF report present; latest executed outputs still need upload |
 | C3 | Flickr8k Image Captioning | Image-to-text | Notebook + PDF report present; verify latest executed outputs |
 
 ## TASK A — NUMERICAL DATA
@@ -92,7 +92,7 @@ The assignment requires an executed notebook and a maximum-two-page, double-colu
 - **A2:** executed notebook and PDF report are present.
 - **A3:** notebook and results-based Markdown report are present; its PDF export still needs to be added.
 - **B2 and B3:** saved evaluation results and PDF reports are present.
-- **C2 and C3:** notebook files and generated PDF reports are present in their project folders. Before submission, confirm that the committed notebooks contain the latest executed Colab outputs.
+- **C2:** notebook contains saved cell outputs and its PDF report is present. **C3:** PDF report is present, but the committed notebook currently has no saved cell outputs; upload the executed Colab `.ipynb` before submission. **A3:** a PDF report has been prepared locally; add it to `A3_Dry_Bean/report/`.
 
 No C2/C3 metric values are stated here because the actual result values have not yet been added to the repository.
 
