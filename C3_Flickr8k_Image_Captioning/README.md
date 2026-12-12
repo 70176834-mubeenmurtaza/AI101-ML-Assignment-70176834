@@ -1,5 +1,0 @@
-# C3 — Flickr8k Image Captioning
-
-The notebook downloads the public educational Flickr8k image and caption archives into `data/Flickr8k/` (approximately 1 GB of images), then runs a 1,000-image pilot: 800 train / 100 validation / 100 test. It uses frozen ResNet-18 and EfficientNet-B0 visual encoders with an LSTM caption decoder and compares greedy decoding with beam widths 3 and 5. Feature extraction is limited to the 1,000-image pilot rather than the full image archive.
-
-Use a free Colab runtime with internet access; GPU is strongly recommended. Run all cells in order. The final cell automatically creates `70176834_C3_Flickr8k_Image_Captioning_Report.pdf` from the actual BLEU scores produced by the run. Save both the executed notebook (with outputs) and generated PDF. This pilot is not a full 8,000-image benchmark. Cite Hodosh, Young & Hockenmaier (2013) and check the dataset's terms of use.

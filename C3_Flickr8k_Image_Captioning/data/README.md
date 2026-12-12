@@ -1,1 +1,0 @@
-Download Flickr8k (8,091 images and five captions per image). Extract images to `Images/` and captions to `captions.txt` in this folder. Do not commit the dataset or large feature caches.
